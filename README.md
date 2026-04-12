@@ -116,6 +116,7 @@ CosmoSQLClient-Swift utilizes a non-blocking I/O architecture powered by SwiftNI
 ## Related Projects
 
 - **[CosmoSQLClient-Dotnet](https://github.com/vkuttyp/CosmoSQLClient-Dotnet)** — The .NET port of this library, offering the same unified API and performance principles.
+- **[SQLClient-Swift](https://github.com/vkuttyp/SQLClient-Swift)** — The original MSSQL driver using FreeTDS (predecessor to this package).
 
 ## License
 
