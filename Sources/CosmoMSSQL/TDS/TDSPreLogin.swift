@@ -21,7 +21,8 @@ enum PreLoginEncryption: UInt8 {
 }
 
 struct TDSPreLoginRequest {
-    var clientVersion: (UInt8, UInt8, UInt8, UInt8) = (8, 0, 0, 0)
+    // Changed from TDS 8.0 to TDS 7.4 for better Azure SQL compatibility
+    var clientVersion: (UInt8, UInt8, UInt8, UInt8) = (7, 4, 0, 0)
     var encryption: PreLoginEncryption
 
     init(encryption: PreLoginEncryption = .on) {
